@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-eb-mode="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,16 +8,22 @@
   <title>Pixel Language — A small language. An infinite canvas.</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="portfolio-system.css">
 </head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="./" aria-label="Pixel Language home"><span class="brand-icon" aria-hidden="true">▦</span> pixel<span class="brand-soft">language</span><span class="version">v0.1</span></a>
-    <a class="repo-link" href="https://github.com/elliottbarnes/pixel-language" target="_blank" rel="noopener noreferrer">View source <span aria-hidden="true">↗</span></a>
+<body class="eb-page">
+  <header class="eb-mast">
+    <div class="eb-identity">
+      <a href="https://elliottbarnes.ca/#pixel-language" aria-label="Elliott Barnes portfolio, Pixel Language project"><span class="eb-mark" aria-hidden="true">EB</span>Portfolio</a>
+      <span class="eb-name">Pixel Language</span>
+    </div>
+    <nav aria-label="Project links">
+      <a href="https://github.com/elliottbarnes/pixel-language">Source <span aria-hidden="true">↗</span></a>
+    </nav>
   </header>
   <main>
     <section class="intro" aria-labelledby="page-title">
-      <div><p class="eyebrow"><span class="live-dot"></span> A GRAPHICS COMPILER, OPEN TO INSPECTION</p><h1 id="page-title">Small language.<br><span>Infinite canvas.</span></h1></div>
-      <p class="intro-copy">A few expressions become pixels.<br>Write a program, trace its types, and see the shader your GPU actually runs.</p>
+      <div><h1 class="eb-title" id="page-title">From code to <span>pixels.</span></h1></div>
+      <p class="intro-copy">Change an expression and compile it. Inspect the GLSL or watch the shader run on your GPU.</p>
     </section>
     <div class="pipeline" aria-label="Compilation stages"><span>01 <b>Source</b></span><i aria-hidden="true">→</i><span>02 <b>Syntax tree</b></span><i aria-hidden="true">→</i><span>03 <b>Type check</b></span><i aria-hidden="true">→</i><span>04 <b>GLSL</b></span><i aria-hidden="true">→</i><span class="pipeline-active">05 <b>Pixels</b></span></div>
     <section class="workspace" aria-label="Graphics playground">
